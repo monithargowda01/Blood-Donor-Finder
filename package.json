@@ -1,0 +1,24 @@
+{
+  "name": "blood-donor-finder",
+  "version": "1.0.0",
+  "description": "",
+  "main": "actions.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/monithargowda01/Blood-Donor-Finder.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/monithargowda01/Blood-Donor-Finder/issues"
+  },
+  "homepage": "https://github.com/monithargowda01/Blood-Donor-Finder#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
